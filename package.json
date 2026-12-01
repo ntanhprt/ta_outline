@@ -218,7 +218,7 @@
     "proxy-from-env": "^1.1.0",
     "query-string": "^9.5.0",
     "rate-limiter-flexible": "^2.4.2",
-    "react": "^19.2.8",
+    "react": "^19.3.1",
     "react-avatar-editor": "^15.1.0",
     "react-colorful": "^5.8.0",
     "react-day-picker": "^8.10.2",
@@ -325,7 +325,7 @@
     "@types/png-chunks-extract": "^1.0.2",
     "@types/proxy-from-env": "^1.0.4",
     "@types/quoted-printable": "^1.0.2",
-    "@types/react": "19.2.18",
+    "@types/react": "19.3.3",
     "@types/react-dom": "^19.2.4",
     "@types/react-portal": "^4.0.7",
     "@types/react-router-dom": "^5.3.3",
@@ -371,7 +371,7 @@
     "vitest": "^4.1.11"
   },
   "resolutions": {
-    "@types/react": "19.2.18",
+    "@types/react": "19.3.3",
     "@types/koa": "2.15.1",
     "prosemirror-transform": "1.10.5",
     "prismjs": "1.30.0",
